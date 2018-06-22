@@ -1,0 +1,10 @@
+{| class="wikitable" style="color:green; background-color:#ffffcc;" cellpadding="10"
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
